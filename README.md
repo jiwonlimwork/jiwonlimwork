@@ -1,16 +1,18 @@
-## Hi there 👋
+# Jiwon Lim
 
-<!--
-**jiwonlimwork/jiwonlimwork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. in Business Analytics at Columbia University
 
-Here are some ideas to get you started:
+My interests include machine learning, mathematical optimization, scientific computing, and quantitative finance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research & Technical Projects
+
+- [Quantum Kernel Machine Learning](https://github.com/jiwonlimwork/quantum-kernel-ml-benchmark) — Comparative analysis of quantum and classical kernels, feature-map optimization, and computational performance.
+- [QAOA for Max-Cut](https://github.com/jiwonlimwork/qaoa-quantum-optimization) — Benchmarking quantum optimization algorithms against classical methods, with an emphasis on solution quality and computational resources.
+
+## Technical Skills
+
+Python · SQL · R · C · Qiskit · NumPy · Pandas · scikit-learn
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/limjiwon/)
