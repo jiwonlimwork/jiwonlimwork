@@ -2,7 +2,7 @@
 
 M.S. in Business Analytics at Columbia University
 
-My interests include machine learning, mathematical optimization, scientific computing, and quantitative finance.
+My interests are machine learning, mathematical optimization, scientific computing, and quantitative finance.
 
 ### Projects
 
